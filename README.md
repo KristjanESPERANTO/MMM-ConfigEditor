@@ -62,6 +62,17 @@ address: "0.0.0.0",
 ipWhitelist: [], // [] allows any device on your network
 ```
 
+## Demo
+
+When the module is installed inside MagicMirror, run:
+
+```bash
+node --run demo
+```
+
+The demo uses [demo.config.js](demo.config.js) and opens MagicMirror on
+`http://localhost:8080/settings`. Saving does not restart the demo process.
+
 ## Update
 Update this module by navigating to its directory and using git pull:
 

@@ -32,6 +32,7 @@
   },
   "homepage": "https://github.com/Justin-Shultz/MMM-ConfigEditor#readme",
   "scripts": {
+    "demo": "cd ../../ && MM_CONFIG_FILE=modules/MMM-ConfigEditor/demo.config.js node --run start:dev",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "test": "node --test test/*.test.js"
